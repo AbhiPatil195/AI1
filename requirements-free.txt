@@ -1,0 +1,73 @@
+# =============================================================================
+# FREE DEPENDENCIES - No Paid APIs Required
+# =============================================================================
+
+# Core dependencies
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+httpx>=0.26.0
+aiofiles>=23.2.1
+
+# Logging
+loguru>=0.7.2
+
+# Data processing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Web scraping (FREE)
+beautifulsoup4>=4.12.0
+lxml>=5.1.0
+requests>=2.31.0
+playwright>=1.41.0
+
+# Vector store (LOCAL - FREE)
+chromadb>=0.4.22
+sentence-transformers>=2.3.1
+
+# Visualization (FREE)
+matplotlib>=3.8.0
+plotly>=5.18.0
+
+# Document processing (FREE)
+PyMuPDF>=1.23.0
+python-docx>=1.1.0
+markdown2>=2.4.12
+
+# FREE LLM Options (Choose one or more)
+
+# Option 1: Ollama (Local - Recommended)
+# No package needed, just install: https://ollama.ai/
+
+# Option 2: Groq (Cloud - FREE Tier)
+groq>=0.4.0
+
+# Option 3: Google Gemini (FREE Tier)
+google-generativeai>=0.3.0
+
+# Option 4: HuggingFace (FREE Inference)
+huggingface-hub>=0.19.0
+
+# Utilities
+tenacity>=8.2.3
+rich>=13.7.0
+jsonlines>=4.0.0
+
+# Code execution security
+RestrictedPython>=6.2
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
+pytest-mock>=3.12.0
+
+# =============================================================================
+# INSTALLATION
+# =============================================================================
+# pip install -r requirements-free.txt
+# 
+# Then choose your FREE LLM:
+# - Ollama: https://ollama.ai/ (RECOMMENDED - 100% free, unlimited)
+# - Groq: Get free API key at https://console.groq.com/
+# - Gemini: Get free key at https://makersuite.google.com/
+# =============================================================================
